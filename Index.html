@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SDIHS</title>
+    <link rel="stylesheet" href="aed - Copy - Copy.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Group website</h1>
+    <h2>I.C.T</h2>
+</header>
+
+<nav class="top-nav">
+    <ul>
+        <li>
+            <a href="#" onclick="showTopContent('home'); return false;">Home</a>
+        </li>
+
+        <li>
+            <a href="#" onclick="showTopContent('guide'); return false;">Guide</a>
+        </li>
+
+        <li>
+            <a href="#" onclick="showTopContent('content'); return false;">Content</a>
+        </li>
+
+        <li>
+            <a href="#" onclick="showTopContent('information'); return false;">Information</a>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Activities</a>
+            <div class="dropdown-content">
+                <a href="Activity_1-SDIHS.html">Activity 1</a>
+                <a href="Activity_2-SDIHS.html">Activity 2</a>
+                <a href="Activity_3-images.html">Activity 3</a>
+                <a href="Activity_4-Borders.html">Activity 4</a>
+                <a href="Activity_5-links.html">Activity 5</a>
+                <a href="#">Activity 6</a>
+                <a href="Activity_7-list.html">Activity 7</a>
+                <a href="Activity_8-table.html">Activity 8</a>
+                <a href="Activity_9-alignment.html">Activity 9</a>
+                <a href="#">Activity 10</a>
+                <a href="Activity_11-transiton.html">Activity 11</a>
+            </div>
+        </li>
+
+        <li>
+            <a href="#" onclick="showTopContent('assessment'); return false;">Assessment</a>
+        </li>
+
+        <li>
+            <a href="#" onclick="showTopContent('enrichment'); return false;">Enrichment Activities</a>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">About</a>
+            <div class="dropdown-content">
+                <a href="https://www.facebook.com/share/1HxfSMzGpk/">Aled's fb</a>
+                <a href="#">Floyd's fb</a>
+            </div>
+        </li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#" onclick="loadContent('home'); return false;">Performance Standards</a></li>
+            <li><a href="#" onclick="loadContent('info1'); return false;">Content Standards</a></li>
+            <li><a href="#" onclick="loadContent('info2'); return false;">Learning Competency</a></li>
+            <li><a href="#" onclick="loadContent('info3'); return false;">Reference</a></li>
+        </ul>
+    </nav>
+
+    <main id="content">
+        <h2>Navigation Bar</h2>
+        <h1>
+            TECHNOLOGY AND LIVELIHOOD<br>
+            EDUCATION<br>
+            ICT<br>
+            Grade 9 and Grade 10<br><br>
+            Visual Arts
+        </h1>
+    </main>
+
+</div>
+
+<script>
+
+
+function showTopContent(section) {
+    const content = document.getElementById("content");
+
+    if (section === "home") {
+        content.innerHTML = `
+            <h2>Navigation Bar</h2>
+            <h1>
+                TECHNOLOGY AND LIVELIHOOD<br>
+                EDUCATION<br>
+                ICT<br>
+                Grade 9 and Grade 10<br><br>
+                Visual Arts
+            </h1>
+        `;
+    }
+
+    else if (section === "guide") {
+        content.innerHTML = `
+            <h1>Welcome grade 9&10 learners</h1>
+            <br>
+            <h2>
+                This ESIM is designed for you who struggle and
+                encounter difficulty in Clean-up Simple Key Drawings.
+            </h2>
+        `;
+    }
+
+    else if (section === "content") {
+        content.innerHTML = `
+            <h1>Content</h1>
+            <h2>Clean-up of Simple Key Drawings</h2>
+
+            <h3>1. Rough Sketch</h3>
+            <p>
+                A rough sketch is the initial drawing of a character.
+                It serves as a guide for creating the final clean-up drawing.
+            </p>
+
+            <img src="rough-sketch.jpeg"
+                 alt="Example of a rough character sketch"
+                 style="width:350px; max-width:100%; height:auto;">
+
+            <p><b>Figure 1.</b> Example of a Rough Character Sketch</p>
+
+            <h3>2. Model Sheet</h3>
+            <p>
+                A model sheet is a reference guide that shows
+                the character's appearance, proportions, and different views.
+            </p>
+        `;
+    }
+
+    else if (section === "information") {
+        content.innerHTML = `
+            <h1>Information</h1>
+
+            <h2>What is Clean-up Drawing?</h2>
+            <p>
+                Clean-up drawing is the process of refining rough
+                animation drawings by making the lines cleaner,
+                smoother, and more organized.
+            </p>
+
+            <h2>Importance of Clean-up Drawing</h2>
+            <ul>
+                <li>Makes character drawings neat and clear.</li>
+                <li>Maintains consistent character appearance.</li>
+                <li>Removes unnecessary rough sketch lines.</li>
+                <li>Prepares drawings for animation.</li>
+            </ul>
+
+            <h2>Steps in Clean-up Drawing</h2>
+            <ol>
+                <li>Start with a rough sketch.</li>
+                <li>Follow the original key drawing as a guide.</li>
+                <li>Refine the outlines and character details.</li>
+                <li>Remove unnecessary sketch lines.</li>
+                <li>Review the final clean drawing.</li>
+            </ol>
+        `;
+    }
+
+    else if (section === "assessment") {
+        content.innerHTML = `
+            <h1>Assessment</h1>
+            <p>
+                Review the important concepts of Clean-up Simple Key Drawings.
+            </p>
+        `;
+    }
+
+    else if (section === "enrichment") {
+        content.innerHTML = `
+            <h1>Enrichment Activities</h1>
+            <p>Practice and improve your drawing skills.</p>
+        `;
+    }
+}
+
+
+
+function loadContent(section) {
+    const content = document.getElementById("content");
+
+    if (section === "home") {
+        content.innerHTML = `
+            <h2>Performance Standard</h2>
+            <p>
+                Demonstrate an understanding of the basic concepts
+                of animation and clean-up drawing.
+            </p>
+        `;
+    }
+
+    else if (section === "info1") {
+        content.innerHTML = `
+            <h2>Content Standard</h2>
+            <p>
+                Demonstrate an understanding of the basics of animation,
+                clean-up, and in-between simple drawings.
+            </p>
+        `;
+    }
+
+    else if (section === "info2") {
+        content.innerHTML = `
+            <h1>Learning Competency</h1>
+
+            <p><strong>Produce clean-up simple key drawings.</strong></p>
+
+            <h2>Example of a Clean-up Drawing</h2>
+
+            <p>
+                A clean-up drawing is a refined version of a rough sketch.
+                It has clear, smooth, and neat lines.
+            </p>
+
+            <img src="clean.jpeg"
+                 alt="Example of a clean-up drawing"
+                 style="width:350px; max-width:100%; height:auto;">
+        `;
+    }
+
+    else if (section === "info3") {
+        content.innerHTML = `
+            <h1>Reference</h1>
+
+            <p>
+                Below are examples of a rough sketch and a clean-up sketch.
+                Compare them to see how an initial drawing is refined
+                into a cleaner and smoother drawing.
+            </p>
+
+            <h2>1. Rough Sketch</h2>
+
+            <img src="rough-sketch.jpeg"
+                 alt="Example of a rough sketch"
+                 style="width:350px; max-width:100%; height:auto;">
+
+            <p>
+                <strong>Rough Sketch:</strong>
+                The initial drawing used as a guide.
+            </p>
+
+            <h2>2. Clean-up Sketch</h2>
+
+            <img src="clean.jpeg"
+                 alt="Example of a clean-up sketch"
+                 style="width:350px; max-width:100%; height:auto;">
+
+            <p>
+                <strong>Clean-up Sketch:</strong>
+                The refined drawing with clean and smooth lines.
+            </p>
+        `;
+    }
+}
+
+</script>
+<footer>
+    <h2>&copy; Thank you for visiting our Group website</h2>
+</footer>
+
+</body>
+</html>
+
